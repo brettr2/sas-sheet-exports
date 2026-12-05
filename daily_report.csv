@@ -1,36 +1,36 @@
-﻿Last Date Data Updated,2026-12-03,,,,Captured: 06:35,,,,,,,,,,,,
+﻿Last Date Data Updated,2026-12-04,,,,Captured: 02:10,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,
 Performance,,,Theta / Risk,,,Capital Efficiencies,,,Directional Exposure,,,Theta Projections,,,AUM Projections,,
 ,,,,,,,,,,,,,,,,bwD,bwD+θ
-Firm AUM,"$6,814,609",,Real Theta,"$2,322",,IBKR Theta,"$2,958",,b/w Deltas,"1,251.18",,"$12,000",5.46%,"$255,075",SPX 7700 (4.84%),"$5,182,045 (10.92%)","$5,228,477 (11.92%)"
-Flows,"$-50,000",,Futures Theta,"$2,213",,Real Theta,"$2,322",,Gamma Dollars,"$-2,283",,"$10,000",4.60%,"$214,898",SPX 7650 (4.16%),"$5,119,486 (9.59%)","$5,165,919 (10.58%)"
-Start AUM,"$4,721,695",,Equity Theta,$9.05,,Theta/Net Liq,0.06%,,Notional Delta,"$9,262,443",,"$8,000",3.74%,"$174,721",SPX 7600 (3.48%),"$5,056,927 (8.25%)","$5,103,360 (9.24%)"
-AUM after flows,"$4,671,695",,Total Positions,49,,Rlz P/L Goal,4.25%,"$200,672",Delta/Net Liq,196.47%,,"$7,500",3.53%,"$164,911",SPX 7550 (2.79%),"$4,994,368 (6.91%)","$5,040,801 (7.90%)"
-Current AUM,"$4,814,174",,,,,Avg Daily Theta to Goal,25.01%,,VaR,"$353,145",,,,,SPX 7500 (2.11%),"$4,931,810 (5.57%)","$4,978,242 (6.56%)"
-ref. SPX,"7,405.98",0.83%,Realized P/L (day),"$7,638",,Theta/Day Needed,"$9,282",,,,,,,,SPX 7450 (1.43%),"$4,869,251 (4.23%)","$4,915,683 (5.22%)"
-Returns (gross),3.06%,,Unrealized P/L Chg,"$-38,507",,Total $ Needed for Goal,"$185,645",,Net Liquidation,"$4,714,425",,,,,SPX 7400 (0.75%),"$4,806,692 (2.89%)","$4,853,125 (3.88%)"
-Returns (net of fees),2.53%,,Exposure Fee,$0.00,,Project Rlz Return,1.30%,,Maint Margin,"$1,703,386",,,,,SPX 7350 (0.07%),"$4,744,133 (1.55%)","$4,790,566 (2.54%)"
-Realized P/L (gross),0.32%,"$15,027",Total Fees,$-0.15,,Realized to Date vs. Goal,7.49%,"$15,027",Margin Util,36.13%,,,,,SPX 7300 (-0.61%),"$4,681,574 (0.21%)","$4,728,007 (1.21%)"
-Month High,"$4,850,702",3.83%,MTD Perf Fee,"$20,018",,Cadence,100%,,Initial Margin,"$1,959,483",,,,,SPX 7250 (-1.29%),"$4,619,016 (-1.13%)","$4,665,448 (-0.13%)"
-Month Low (NEW),"$4,814,174",3.05%,,,,,,,Excess Liquidity,"$3,011,702",,,,,SPX 7200 (-1.97%),"$4,556,457 (-2.47%)","$4,602,889 (-1.47%)"
-Net MTD/YTD Alpha,1.70%,38.06%,Leverage,,,Theta/Net Liq levels,,,Available Funds,"$2,731,909",,,,,SPX 7150 (-2.65%),"$4,493,898 (-3.81%)","$4,540,331 (-2.81%)"
-YTD Returns (Gross/Net),46.25%,37.79%,Notional Leverage,573.30x,,0.40%,"$18,858",,Cushion,63.88%,,,,,SPX 7100 (-3.33%),"$4,431,339 (-5.14%)","$4,477,772 (-4.15%)"
-Mtd/YTD SPX,0.83%,8.19%,VAR/Net Liq,0.07x,,0.35%,"$16,500",,,,,,,,SPX 7050 (-4.01%),"$4,368,780 (-6.48%)","$4,415,213 (-5.49%)"
-Mtd/YTD SPX TR,0.86%,9.35%,,,,0.25%,"$11,786",,,,,,,,SPX 7000 (-4.69%),"$4,306,222 (-7.82%)","$4,352,654 (-6.83%)"
-,,,HWM,,,,,,,,,,,,SPX 6950 (-5.37%),"$4,243,663 (-9.16%)","$4,290,095 (-8.17%)"
-Margin Call,"$1,703,386",,HWM Value,"$4,735,287",,Total Trading Days,23,,,,,,,,SPX 6900 (-6.06%),"$4,181,104 (-10.50%)","$4,227,537 (-9.51%)"
-Drop Before MC,-8.60%,,Distance to HWM,1.67%,,Trading Days Elapsed,3,,Daily (Prev Day MTM),,,,MTD MTM,,,,
-SPX Value at MC,"6,766",,Synthetic HWM,"$4,735,287",,Trading Days Remaining,20,,,% Ret,90% Trans,80-89%,,% Ret,90% Trans,80-89%,
-,,,,,,,,,Stocks,-0.62%,,,Stocks,-0.03%,,,
-,,,Monthly Goal,,,Rlz (gross) 1/4s - 4.25% target,,,Equity Opts,-0.08%,0.00%,0.00%,Equity Opts,-0.08%,0.00%,0.00%,
-,,,Monthly Goal %,2.50%,,12/08/2026,1.06%,"$35,141",Spot Futures,0.03%,,,Spot Futures,1.44%,,,
-,,,Monthly Goal $,"$116,792",,12/16/2026,2.12%,"$85,309",Futures Opts,0.02%,-0.13%,-0.12%,Futures Opts,0.39%,-0.13%,-0.12%,
-,,,Monthly AUM Goal,"$4,788,487",,12/23/2026,3.19%,"$135,477",Total,-0.65%,-0.52%,-0.53%,Total,1.72%,1.85%,1.84%,
-,,,Monthly Goal Gross,"$4,804,213",,12/31/2026,4.25%,"$185,645",,,,,,,,,
+Firm AUM,"$6,644,342",,Real Theta,"$4,023",,IBKR Theta,"$6,094",,b/w Deltas,"1,469.32",,"$12,000",5.16%,"$241,059",SPX 7600 (3.48%),"$5,090,957 (8.97%)","$5,167,387 (10.61%)"
+Flows,"$-50,000",,Futures Theta,"$4,190",,Real Theta,"$4,023",,Gamma Dollars,"$-4,193",,"$10,000",4.35%,"$203,219",SPX 7550 (2.79%),"$5,017,492 (7.40%)","$5,093,921 (9.04%)"
+Start AUM,"$4,721,695",,Equity Theta,$13.63,,Theta/Net Liq,0.13%,,Notional Delta,"$10,687,273",,"$8,000",3.53%,"$164,911",SPX 7500 (2.11%),"$4,944,026 (5.83%)","$5,020,456 (7.47%)"
+AUM after flows,"$4,671,695",,Total Positions,57,,Rlz P/L Goal,4.25%,"$200,672",Delta/Net Liq,232.42%,,"$7,500",3.33%,"$155,567",SPX 7450 (1.43%),"$4,870,560 (4.26%)","$4,946,990 (5.89%)"
+Current AUM,"$4,645,857",,,,,Avg Daily Theta to Goal,40.77%,,VaR,"$349,254",,,,,SPX 7400 (0.75%),"$4,797,094 (2.68%)","$4,873,524 (4.32%)"
+ref. SPX,"7,297.07",-0.65%,Realized P/L (day),"$-1,803",,Theta/Day Needed,"$9,866",,,,,,,,SPX 7350 (0.07%),"$4,723,628 (1.11%)","$4,800,058 (2.75%)"
+Returns (gross),-0.54%,,Unrealized P/L Chg,"$-176,005",,Total $ Needed for Goal,"$187,448",,Net Liquidation,"$4,598,298",,,,,SPX 7300 (-0.61%),"$4,650,162 (-0.46%)","$4,726,592 (1.18%)"
+Returns (net of fees),-0.68%,,Exposure Fee,$-9.33,,Project Rlz Return,1.90%,,Maint Margin,"$1,968,546",,,,,SPX 7250 (-1.29%),"$4,576,696 (-2.03%)","$4,653,126 (-0.40%)"
+Realized P/L (gross),0.28%,"$13,225",Total Fees,$-9.33,,Realized to Date vs. Goal,6.59%,"$13,225",Margin Util,42.81%,,,,,SPX 7200 (-1.97%),"$4,503,230 (-3.61%)","$4,579,660 (-1.97%)"
+Month High,"$4,850,702",3.83%,MTD Perf Fee,$-173.91,,Cadence,100%,,Initial Margin,"$2,271,317",,,,,SPX 7150 (-2.65%),"$4,429,764 (-5.18%)","$4,506,194 (-3.54%)"
+Month Low (NEW),"$4,645,857",-0.55%,,,,,,,Excess Liquidity,"$2,630,022",,,,,SPX 7100 (-3.33%),"$4,356,299 (-6.75%)","$4,432,728 (-5.12%)"
+Net MTD/YTD Alpha,-0.04%,34.24%,Leverage,,,Theta/Net Liq levels,,,Available Funds,"$2,327,251",,,,,SPX 7050 (-4.01%),"$4,282,833 (-8.32%)","$4,359,263 (-6.69%)"
+YTD Returns (Gross/Net),40.83%,33.15%,Notional Leverage,562.80x,,0.40%,"$18,393",,Cushion,57.20%,,,,,SPX 7000 (-4.69%),"$4,209,367 (-9.90%)","$4,285,797 (-8.26%)"
+Mtd/YTD SPX,-0.65%,6.60%,VAR/Net Liq,0.08x,,0.35%,"$16,094",,,,,,,,SPX 6950 (-5.37%),"$4,135,901 (-11.47%)","$4,212,331 (-9.83%)"
+Mtd/YTD SPX TR,0.86%,9.35%,,,,0.25%,"$11,496",,,,,,,,SPX 6900 (-6.06%),"$4,062,435 (-13.04%)","$4,138,865 (-11.41%)"
+,,,HWM,,,,,,,,,,,,SPX 6850 (-6.74%),"$3,988,969 (-14.61%)","$4,065,399 (-12.98%)"
+Margin Call,"$1,968,546",,HWM Value,"$4,735,287",,Total Trading Days,23,,,,,,,,SPX 6800 (-7.42%),"$3,915,503 (-16.19%)","$3,991,933 (-14.55%)"
+Drop Before MC,-6.98%,,Distance to HWM,-1.89%,,Trading Days Elapsed,4,,Daily (Prev Day MTM),,,,MTD MTM,,,,
+SPX Value at MC,"6,766",,Synthetic HWM,"$4,735,287",,Trading Days Remaining,19,,,% Ret,90% Trans,80-89%,,% Ret,90% Trans,80-89%,
+,,,,,,,,,Stocks,-1.12%,,,Stocks,-1.15%,,,
+,,,Monthly Goal,,,Rlz (gross) 1/4s - 4.25% target,,,Equity Opts,0.01%,0.00%,0.00%,Equity Opts,-0.08%,0.00%,0.00%,
+,,,Monthly Goal %,2.50%,,12/08/2026,1.06%,"$36,943",Spot Futures,-2.13%,,,Spot Futures,-0.64%,,,
+,,,Monthly Goal $,"$116,792",,12/16/2026,2.12%,"$87,111",Futures Opts,-0.59%,-0.07%,-0.03%,Futures Opts,-0.18%,-0.07%,-0.03%,
+,,,Monthly AUM Goal,"$4,788,487",,12/23/2026,3.19%,"$137,279",Total,-3.83%,-3.76%,-3.80%,Total,-2.05%,-1.98%,-2.02%,
+,,,Monthly Goal Gross,"$4,804,035",,12/31/2026,4.25%,"$187,447",,,,,,,,,
 ,,,GP $,"$23,358",,GP,,,,,,,,,,,
-,,,,,,Current Month,"$20,018",,,,,,,,,,
-,,,YTD ATH (adj),"$4,938,328",-2.51%,Current Quarter,"$25,350",,,,,,,,,,
+,,,,,,Current Month,$-173.91,,,,,,,,,,
+,,,YTD ATH (adj),"$4,938,328",-5.92%,Current Quarter,"$5,158",,,,,,,,,,
 ,,,,,,Crystallized,"$-93,915",,,,,,,,,,
 ,,,,,,Last Redemption,"$-190,000",,,,,,,,,,
-,,,,,,Total Balance,"$31,891",,,,,,,,,,
+,,,,,,Total Balance,"$11,699",,,,,,,,,,
 ,,,,,,,,,,,,,,,,,
