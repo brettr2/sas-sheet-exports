@@ -1,31 +1,31 @@
 ﻿Intraday Snapshot (full account value)
 ,AUM,MTD %,YTD %,Init Margin,VAR,# Pos,Δ$ %,β-Δ %,Init Margin %,Γ %,Vega %,1-day 99.5% VaR %,As Of (ET),Rlz MTD,UnRlz,Cadence
-Personal (paper),$1.063M / $1.067M,+0.66%,-0.36%,$9.2k,$4.9k,4,3%,13%,2%,8%,2%,11%,2026-12-17 17:30,+$6.5k,-$323,0%
-Trebuchet SMA (tsma),$2.005M,+0.50%,+0.25%,$81.9k,$5.9k,7,25%,1%,10%,6%,2%,7%,2026-12-17 17:30,+$10.0k,+$187,0%
+Personal (paper),$1.063M / $1.067M,+0.69%,-0.33%,$9.5k,$4.8k,4,2%,10%,2%,7%,1%,11%,2026-12-18 04:10,+$6.5k,-$111,33%
+Trebuchet SMA (tsma),$2.005M,+0.51%,+0.26%,$80.2k,$6.1k,7,25%,3%,10%,6%,2%,8%,2026-12-18 04:10,+$10.0k,+$308,24%
 
 
 Capital Account (NAV ledger)
 ,Month,Beginning,Additions,Redemptions,Net Income,Realized $,Realized %,Ending,Month %,YTD %,Our Estimate,Gap,Source
-Personal (paper),2026-12,"$88,990",$0,$0,"$7,159","$7,466",8.39%,"$96,149",8.04%,-3.85%,,,live estimate
+Personal (paper),2026-12,"$88,990",$0,$0,"$7,421","$7,517",8.45%,"$96,411",8.34%,-3.59%,,,live estimate
 Personal (paper),2026-11,"$97,150",$0,$0,"-$8,160","-$11,447",-11.78%,"$88,990",-8.40%,-11.01%,,,"estimate, month closed"
 Personal (paper),2026-10,"$100,000",$0,$0,"-$2,850",$453,0.45%,"$97,150",-2.85%,-2.85%,,,"estimate, month closed"
 
 ,Funding Notice,Room to Notice,Termination,Initial Amount,NLV As Of
-Personal (paper),"$50,000","$46,149","$10,000","$100,000",2026-12-17 14:51:35
-Trebuchet SMA (tsma),2026-12,"$295,125",$0,$0,"$7,800","$9,948",3.37%,"$302,925",2.64%,0.97%,,,live estimate
+Personal (paper),"$50,000","$46,411","$10,000","$100,000",2026-12-18 02:01:35
+Trebuchet SMA (tsma),2026-12,"$295,125",$0,$0,"$7,870","$9,948",3.37%,"$302,995",2.67%,0.99%,,,live estimate
 Trebuchet SMA (tsma),2026-11,"$293,335",$0,$0,"$1,789","-$4,884",-1.66%,"$295,125",0.61%,-1.63%,"$1,520",$269,NAV
 Trebuchet SMA (tsma),2026-10,$0,"$300,000",$0,"-$6,665",-$176,-0.06%,"$293,335",-2.22%,-2.22%,"-$6,402",-$262,NAV
 
 ,Funding Notice,Room to Notice,Termination,Initial Amount,NLV As Of
-Trebuchet SMA (tsma),"$151,462","$151,462","$30,292","$302,925",2026-12-17 14:51:25
+Trebuchet SMA (tsma),"$151,497","$151,497","$30,299","$302,995",2026-12-18 02:01:17
 
 
 Net and Realized Return
 ,Period,Net Return $,Net Return %,Realized $,Realized %,Open $,Our Capital,After Realized,Net % of Alloc,Realized % of Alloc
-Personal (paper),This month,"$7,159",8.04%,"$7,466",8.39%,-$307,"$88,990",,0.72%,0.75%
-Personal (paper),Since start,"-$3,851",-3.85%,"-$3,529",-3.53%,-$323,"$100,000","$96,471",-0.39%,-0.35%
-Trebuchet SMA (tsma),This month,"$9,957",3.37%,"$9,948",3.37%,$9,"$295,125",,0.50%,0.50%
-Trebuchet SMA (tsma),Since start,"$5,075",1.69%,"$4,888",1.63%,$187,"$300,000",,0.25%,0.24%
+Personal (paper),This month,"$7,421",8.34%,"$7,517",8.45%,-$96,"$88,990",,0.74%,0.75%
+Personal (paper),Since start,"-$3,589",-3.59%,"-$3,478",-3.48%,-$111,"$100,000","$96,522",-0.36%,-0.35%
+Trebuchet SMA (tsma),This month,"$10,079",3.42%,"$9,948",3.37%,$131,"$295,125",,0.50%,0.50%
+Trebuchet SMA (tsma),Since start,"$5,196",1.73%,"$4,888",1.63%,$308,"$300,000",,0.26%,0.24%
 
 
 Monthly Distributions (Crystallized)
@@ -46,5 +46,5 @@ Trebuchet SMA (tsma),$1.995M,-0.03%,-0.24%,$27.3k,$3.5k,5,56,$144.7k,18%,2%,3%,4
 
 Fund Economics
 ,NAV,Net Profit,HWM,Fee Rate,Potential Payout,Deposit,To Ramp,Capital Account,Distributed,As Of (ET)
-Personal (paper),$1.063M,$-3.9k,$1.067M,55.0%,$0,$100.0k,$100.0k,$96.1k,$0,2026-12-17 17:30
-Trebuchet SMA (tsma),$2.005M,$5.1k,$2.000M,57.5%,$2.9k,$300.0k,$100.0k,$302.9k,$0,2026-12-17 17:30
+Personal (paper),$1.063M,$-3.6k,$1.067M,55.0%,$0,$100.0k,$100.0k,$96.4k,$0,2026-12-18 04:10
+Trebuchet SMA (tsma),$2.005M,$5.2k,$2.000M,57.5%,$3.0k,$300.0k,$100.0k,$303.0k,$0,2026-12-18 04:10
