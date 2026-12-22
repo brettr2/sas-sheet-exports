@@ -1,22 +1,22 @@
 ﻿Intraday Snapshot (full account value)
 ,AUM,MTD %,YTD %,Init Margin,VAR,# Pos,Δ$ %,β-Δ %,Init Margin %,Γ %,Vega %,1-day 99.5% VaR %,As Of (ET),Rlz MTD,UnRlz,Cadence
-Trebuchet SMA (tsma),$2.005M,+0.51%,+0.26%,$135.5k,$15.6k,15,55%,4%,17%,21%,4%,18%,2026-12-22 04:10,+$9.5k,+$778,100%
+Trebuchet SMA (tsma),$2.006M,+0.54%,+0.29%,$135.3k,$15.6k,15,55%,2%,17%,20%,4%,18%,2026-12-22 08:35,+$9.5k,+$1.3k,100%
 
 
 Capital Account (NAV ledger)
 ,Month,Beginning,Additions,Redemptions,Net Income,Realized $,Realized %,Ending,Month %,YTD %,Our Estimate,Gap,Source
-Trebuchet SMA (tsma),2026-12,"$295,125",$0,$0,"$7,885","$9,504",3.22%,"$303,010",2.67%,1.00%,,,live estimate
+Trebuchet SMA (tsma),2026-12,"$295,125",$0,$0,"$8,199","$9,504",3.22%,"$303,323",2.78%,1.10%,,,live estimate
 Trebuchet SMA (tsma),2026-11,"$293,335",$0,$0,"$1,789","-$4,884",-1.66%,"$295,125",0.61%,-1.63%,"$1,520",$269,NAV
 Trebuchet SMA (tsma),2026-10,$0,"$300,000",$0,"-$6,665",-$176,-0.06%,"$293,335",-2.22%,-2.22%,"-$6,402",-$262,NAV
 
 ,Funding Notice,Room to Notice,Termination,Initial Amount,NLV As Of
-Trebuchet SMA (tsma),"$151,505","$151,505","$30,301","$303,010",2026-12-22 02:01:19
+Trebuchet SMA (tsma),"$151,662","$151,662","$30,332","$303,323",2026-12-22 06:31:37
 
 
 Net and Realized Return
 ,Period,Net Return $,Net Return %,Realized $,Realized %,Open $,Our Capital,After Realized,Net % of Alloc,Realized % of Alloc
-Trebuchet SMA (tsma),This month,"$10,105",3.42%,"$9,504",3.22%,$601,"$295,125",,0.51%,0.48%
-Trebuchet SMA (tsma),Since start,"$5,223",1.74%,"$4,445",1.48%,$778,"$300,000",,0.26%,0.22%
+Trebuchet SMA (tsma),This month,"$10,650",3.61%,"$9,504",3.22%,"$1,146","$295,125",,0.53%,0.48%
+Trebuchet SMA (tsma),Since start,"$5,768",1.92%,"$4,445",1.48%,"$1,323","$300,000",,0.29%,0.22%
 
 
 Monthly Distributions (Crystallized)
@@ -33,4 +33,4 @@ Trebuchet SMA (tsma),$1.995M,-0.03%,-0.24%,$27.3k,$3.5k,5,56,$144.7k,18%,2%,3%,4
 
 Fund Economics
 ,NAV,Net Profit,HWM,Fee Rate,Potential Payout,Deposit,To Ramp,Capital Account,Distributed,As Of (ET)
-Trebuchet SMA (tsma),$2.005M,$5.2k,$2.000M,57.5%,$3.0k,$300.0k,$100.0k,$303.0k,$0,2026-12-22 04:10
+Trebuchet SMA (tsma),$2.006M,$5.8k,$2.000M,57.5%,$3.3k,$300.0k,$100.0k,$303.3k,$0,2026-12-22 08:35
