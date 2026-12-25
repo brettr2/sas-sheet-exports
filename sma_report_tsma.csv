@@ -1,6 +1,6 @@
 ﻿Intraday Snapshot (full account value)
 ,AUM,MTD %,YTD %,Init Margin,VAR,# Pos,Δ$ %,β-Δ %,Init Margin %,Γ %,Vega %,1-day 99.5% VaR %,As Of (ET),Rlz MTD,UnRlz,Cadence
-Trebuchet SMA (tsma),$2.005M,+0.50%,+0.25%,$370.8k,$21.0k,23,86%,29%,46%,50%,8%,25%,2026-12-25 04:10,+$8.6k,+$1.5k,75%
+Trebuchet SMA (tsma),$2.005M,+0.50%,+0.25%,$370.8k,$33.0k,23,85%,29%,46%,49%,8%,39%,2026-12-25 08:35,+$8.6k,+$1.5k,75%
 
 
 Capital Account (NAV ledger)
@@ -10,7 +10,7 @@ Trebuchet SMA (tsma),2026-11,"$293,335",$0,$0,"$1,789","-$4,884",-1.66%,"$295,12
 Trebuchet SMA (tsma),2026-10,$0,"$300,000",$0,"-$6,665",-$176,-0.06%,"$293,335",-2.22%,-2.22%,"-$6,402",-$262,NAV
 
 ,Funding Notice,Room to Notice,Termination,Initial Amount,NLV As Of
-Trebuchet SMA (tsma),"$151,450","$151,450","$30,290","$302,899",2026-12-25 02:06:43
+Trebuchet SMA (tsma),"$151,450","$151,450","$30,290","$302,899",2026-12-25 06:26:46
 
 
 Net and Realized Return
@@ -33,4 +33,4 @@ Trebuchet SMA (tsma),$1.995M,-0.03%,-0.24%,$27.3k,$3.5k,5,56,$144.7k,18%,2%,3%,4
 
 Fund Economics
 ,NAV,Net Profit,HWM,Fee Rate,Potential Payout,Deposit,To Ramp,Capital Account,Distributed,As Of (ET)
-Trebuchet SMA (tsma),$2.005M,$5.0k,$2.000M,57.5%,$2.9k,$300.0k,$100.0k,$302.9k,$0,2026-12-25 04:10
+Trebuchet SMA (tsma),$2.005M,$5.0k,$2.000M,57.5%,$2.9k,$300.0k,$100.0k,$302.9k,$0,2026-12-25 08:35
