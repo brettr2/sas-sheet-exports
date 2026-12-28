@@ -1,19 +1,19 @@
 ﻿Intraday Snapshot (full account value)
 ,AUM,MTD %,YTD %,Init Margin,VAR,# Pos,Δ$ %,β-Δ %,Init Margin %,Γ %,Vega %,1-day 99.5% VaR %,As Of (ET),Rlz MTD,UnRlz,Cadence
-Personal (paper),$1.058M / $1.067M,+0.16%,-0.86%,$12.4k,,14,0%,0%,1%,,0%,,2026-12-25 17:30,+$6.9k,-$6.4k,19%
+Personal (paper),$1.061M / $1.067M,+0.27%,-0.74%,$15.2k,$15.6k,14,21%,49%,1%,23%,1%,14%,2026-12-28 04:10,+$6.9k,-$3.5k,19%
 
 
 Capital Account (NAV ledger)
 ,Month,Beginning,Additions,Redemptions,Net Income,Realized $,Realized %,Ending,Month %,YTD %,Our Estimate,Gap,Source
-Personal (paper),2026-12,"$250,000",$0,$0,$14,"$6,401",2.56%,"$250,014",0.01%,0.01%,,,live estimate
+Personal (paper),2026-12,"$250,000",$0,$0,"$1,575","$6,401",2.56%,"$251,575",0.63%,0.63%,,,live estimate
 
 ,Funding Notice,Room to Notice,Termination,Initial Amount,NLV As Of
-Personal (paper),"$125,007","$125,007","$25,001","$250,014",2026-12-25 14:53:25
+Personal (paper),"$125,787","$125,787","$25,157","$251,575",2026-12-28 02:02:07
 
 
 Net and Realized Return
 ,Period,Net Return $,Net Return %,Realized $,Realized %,Open $,Our Capital,After Realized,Net % of Alloc,Realized % of Alloc
-Personal (paper),Since start,$25,0.01%,"$6,401",2.56%,"-$6,376","$250,000",,0.00%,0.26%
+Personal (paper),Since start,"$2,863",1.15%,"$6,401",2.56%,"-$3,538","$250,000",,0.11%,0.26%
 
 
 Monthly Statements (full account value)
@@ -24,4 +24,4 @@ Personal (paper),$1.056M,-0.86%,-1.03%,$3.4k,$786,2,48,$23.6k,2%,2%,1%,1%,0%,2%,
 
 Fund Economics
 ,NAV,Net Profit,HWM,Fee Rate,Potential Payout,Deposit,To Ramp,Capital Account,Distributed,As Of (ET)
-Personal (paper),$1.058M,$25,$1.058M,55.0%,$14,$250.0k,$100.0k,$250.0k,$0,2026-12-25 17:30
+Personal (paper),$1.061M,$2.9k,$1.058M,55.0%,$1.6k,$250.0k,$100.0k,$251.6k,$0,2026-12-28 04:10
