@@ -1,8 +1,8 @@
-﻿Last Date Data Updated,2026-12-28,,,,Captured: 02:10,,,,,,,,,,,,
+﻿Last Date Data Updated,2026-12-28,,,,Captured: 03:30,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,
 Performance,,,Theta / Risk,,,Capital Efficiencies,,,Directional Exposure,,,Theta Projections,,,AUM Projections,,
 ,,,,,,,,,,,,,,,,bwD,bwD+θ
-Firm AUM,"$6,841,696",,Real Theta,"$2,414",,IBKR Theta,"$3,839",,b/w Deltas,668.95,,"$12,000",-1.03%,"$-48,839",SPX 7700 (4.84%),"$5,022,222 (5.92%)","$5,026,650 (6.01%)"
+Firm AUM,"$6,841,857",,Real Theta,"$2,414",,IBKR Theta,"$3,839",,b/w Deltas,668.95,,"$12,000",-1.03%,"$-48,839",SPX 7700 (4.84%),"$5,022,222 (5.92%)","$5,026,650 (6.01%)"
 Flows,"$-40,500",,Futures Theta,"$2,340",,Real Theta,"$2,414",,Gamma Dollars,"$-5,974",,"$10,000",-1.15%,"$-54,529",SPX 7650 (4.16%),"$4,988,774 (5.21%)","$4,993,202 (5.30%)"
 Start AUM,"$4,782,179",,Equity Theta,$57.88,,Theta/Net Liq,0.08%,,Notional Delta,"$4,957,308",,"$8,000",-1.28%,"$-60,693",SPX 7600 (3.48%),"$4,955,327 (4.51%)","$4,959,755 (4.60%)"
 AUM after flows,"$4,741,679",,Total Positions,72,,Rlz P/L Goal,4.25%,"$203,243",Delta/Net Liq,103.65%,,"$7,500",-1.31%,"$-62,116",SPX 7550 (2.79%),"$4,921,880 (3.80%)","$4,926,308 (3.89%)"
@@ -52,7 +52,7 @@ Month,Total,ES naked puts,%,ES crash puts,%,ES put hedges,%,ES call spreads,%,ES
 ,,,,,,,,,,,,,,,,,
 Margin Efficiency (options income per $100k of futures-side margin),,,,,,,,,,,,,,,,,
 Month,Per $100k,Options income,Average margin,Per $100k with futures P&L,,,,,,,,,,,,,
-2026-12 (MTD),"$2,169","$37,007","$1,706,141",$410.61,,,,,,,,,,,,,
+2026-12 (MTD),"$2,169","$37,007","$1,706,126",$410.61,,,,,,,,,,,,,
 2026-11,"$5,954","$110,820","$1,861,238","$6,827",,,,,,,,,,,,,
 2026-10,"$4,151","$141,054","$3,398,432","$4,327",,,,,,,,,,,,,
 2026-09,"$4,395","$133,061","$3,027,286","$4,633",,,,,,,,,,,,,
