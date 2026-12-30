@@ -1,8 +1,8 @@
-﻿Last Date Data Updated,2026-12-29,,,,Captured: 03:30,,,,,,,,,,,,
+﻿Last Date Data Updated,2026-12-29,,,,Captured: 06:35,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,
 Performance,,,Theta / Risk,,,Capital Efficiencies,,,Directional Exposure,,,Theta Projections,,,AUM Projections,,
 ,,,,,,,,,,,,,,,,bwD,bwD+θ
-Firm AUM,"$6,829,994",,Real Theta,"$2,536",,IBKR Theta,"$2,559",,b/w Deltas,689.43,,"$12,000",-0.51%,"$-24,183",SPX 7700 (4.84%),"$5,032,085 (6.12%)","$5,032,135 (6.13%)"
+Firm AUM,"$6,830,300",,Real Theta,"$2,536",,IBKR Theta,"$2,559",,b/w Deltas,689.43,,"$12,000",-0.51%,"$-24,183",SPX 7700 (4.84%),"$5,032,085 (6.12%)","$5,032,135 (6.13%)"
 Flows,"$-40,500",,Futures Theta,"$2,428",,Real Theta,"$2,536",,Gamma Dollars,"$-2,483",,"$10,000",-0.59%,"$-27,976",SPX 7650 (4.16%),"$4,997,613 (5.40%)","$4,997,663 (5.40%)"
 Start AUM,"$4,782,179",,Equity Theta,$61.29,,Theta/Net Liq,0.05%,,Notional Delta,"$5,096,763",,"$8,000",-0.68%,"$-32,243",SPX 7600 (3.48%),"$4,963,142 (4.67%)","$4,963,192 (4.67%)"
 AUM after flows,"$4,741,679",,Total Positions,73,,Rlz P/L Goal,4.25%,"$203,243",Delta/Net Liq,106.70%,,"$7,500",-0.70%,"$-33,192",SPX 7550 (2.79%),"$4,928,671 (3.94%)","$4,928,721 (3.94%)"
@@ -52,7 +52,7 @@ Month,Total,ES naked puts,%,ES crash puts,%,ES put hedges,%,ES call spreads,%,ES
 ,,,,,,,,,,,,,,,,,
 Margin Efficiency (options income per $100k of futures-side margin),,,,,,,,,,,,,,,,,
 Month,Per $100k,Options income,Average margin,Per $100k with futures P&L,Options income % of AUM,Drop to margin call (average),Drop to margin call (lowest day),Risk tier (bar color),,,,,,,,,
-2026-12 (MTD),"$2,296","$39,434","$1,717,647",$549.16,0.8%,7.9%,6.0%,yellow (MC lowest < 7%),,,,,,,,,
+2026-12 (MTD),"$2,357","$40,471","$1,717,381",$609.62,0.8%,7.9%,6.0%,yellow (MC lowest < 7%),,,,,,,,,
 2026-11,"$5,954","$110,820","$1,861,238","$6,827",2.3%,6.9%,4.2%,red (MC lowest < 5.5%),,,,,,,,,
 2026-10,"$4,151","$141,054","$3,398,432","$4,327",2.8%,6.2%,4.4%,red (MC lowest < 5.5%),,,,,,,,,
 2026-09,"$4,395","$133,061","$3,027,286","$4,633",2.5%,8.2%,4.5%,red (MC lowest < 5.5%),,,,,,,,,
