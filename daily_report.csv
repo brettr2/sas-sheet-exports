@@ -1,8 +1,8 @@
-﻿Last Date Data Updated,2026-12-30,,,,Captured: 03:30,,,,,,,,,,,,
+﻿Last Date Data Updated,2026-12-30,,,,Captured: 06:35,,,,,,,,,,,,
 ,,,,,,,,,,,,,,,,,
 Performance,,,Theta / Risk,,,Capital Efficiencies,,,Directional Exposure,,,Theta Projections,,,AUM Projections,,
 ,,,,,,,,,,,,,,,,bwD,bwD+θ
-Firm AUM,"$6,788,529",,Real Theta,"$2,018",,IBKR Theta,"$2,968",,b/w Deltas,799.24,,"$12,000",-0.52%,"$-24,657",SPX 7650 (4.16%),"$5,037,176 (6.23%)","$5,037,176 (6.23%)"
+Firm AUM,"$6,788,151",,Real Theta,"$2,018",,IBKR Theta,"$2,968",,b/w Deltas,799.24,,"$12,000",-0.52%,"$-24,657",SPX 7650 (4.16%),"$5,037,176 (6.23%)","$5,037,176 (6.23%)"
 Flows,"$-40,500",,Futures Theta,"$2,002",,Real Theta,"$2,018",,Gamma Dollars,"$-2,235",,"$10,000",-0.56%,"$-26,553",SPX 7600 (3.48%),"$4,997,215 (5.39%)","$4,997,215 (5.39%)"
 Start AUM,"$4,782,179",,Equity Theta,$79.74,,Theta/Net Liq,0.06%,,Notional Delta,"$5,860,773",,"$8,000",-0.60%,"$-28,450",SPX 7550 (2.79%),"$4,957,253 (4.55%)","$4,957,253 (4.55%)"
 AUM after flows,"$4,741,679",,Total Positions,65,,Rlz P/L Goal,4.25%,"$203,243",Delta/Net Liq,124.00%,,"$7,500",-0.61%,"$-28,924",SPX 7500 (2.11%),"$4,917,291 (3.70%)","$4,917,291 (3.70%)"
@@ -52,7 +52,7 @@ Month,Total,ES naked puts,%,ES crash puts,%,ES put hedges,%,ES call spreads,%,ES
 ,,,,,,,,,,,,,,,,,
 Margin Efficiency (options income per $100k of futures-side margin),,,,,,,,,,,,,,,,,
 Month,Per $100k,Options income,Average margin,Per $100k with futures P&L,Options income % of AUM,Drop to margin call (average),Drop to margin call (lowest day),Risk tier (bar color),Risk efficiency ($/100k x MC low),,,,,,,,
-2026-12 (MTD),"$2,947","$50,556","$1,715,688","$1,198",1.1%,8.0%,6.0%,yellow (MC lowest < 7%),"$17,761",,,,,,,,
+2026-12 (MTD),"$2,960","$50,763","$1,715,063","$1,211",1.1%,8.0%,6.0%,yellow (MC lowest < 7%),"$17,840",,,,,,,,
 2026-11,"$5,954","$110,820","$1,861,238","$6,827",2.3%,6.9%,4.2%,red (MC lowest < 5.5%),"$25,192",,,,,,,,
 2026-10,"$4,151","$141,054","$3,398,432","$4,327",2.8%,6.2%,4.4%,red (MC lowest < 5.5%),"$18,160",,,,,,,,
 2026-09,"$4,395","$133,061","$3,027,286","$4,633",2.5%,8.2%,4.5%,red (MC lowest < 5.5%),"$19,724",,,,,,,,
