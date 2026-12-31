@@ -1,28 +1,29 @@
 ﻿Intraday Snapshot (full account value)
 ,AUM,MTD %,YTD %,Init Margin,VAR,# Pos,Δ$ %,β-Δ %,Init Margin %,Γ %,Vega %,1-day 99.5% VaR %,As Of (ET),Rlz MTD,UnRlz,Cadence
-Personal (paper),$1.066M / $1.067M,+0.96%,-0.06%,$28.7k,$9.5k,14,16%,16%,6%,17%,3%,21%,2026-12-31 08:35,+$9.3k,-$694,64%
+Personal (paper),$1.066M / $1.067M,+0.93%,-0.09%,$27.5k,$11.4k,12,15%,29%,6%,13%,3%,25%,2026-12-31 17:30,+$9.8k,-$1.4k,64%
 
 
 Capital Account (NAV ledger)
 ,Month,Beginning,Additions,Redemptions,Net Income,Realized $,Realized %,Ending,Month %,YTD %,Our Estimate,Gap,Source
-Personal (paper),2026-12,"$88,990",$0,$0,"$10,291","$10,970",12.33%,"$99,281",11.56%,-0.72%,,,live estimate
+Personal (paper),2026-12,"$88,990",$0,$0,"$10,109","$11,419",12.83%,"$99,099",11.36%,-0.90%,,,"estimate, month closed"
 Personal (paper),2026-11,"$97,150",$0,$0,"-$8,160","-$11,447",-11.78%,"$88,990",-8.40%,-11.01%,,,"estimate, month closed"
 Personal (paper),2026-10,"$100,000",$0,$0,"-$2,850",$453,0.45%,"$97,150",-2.85%,-2.85%,,,"estimate, month closed"
 
 ,Funding Notice,Room to Notice,Termination,Initial Amount,NLV As Of
-Personal (paper),"$50,000","$49,281","$10,000","$100,000",2026-12-31 06:33:28
+Personal (paper),"$50,000","$49,099","$10,000","$100,000",2026-12-31 14:53:36
 
 
 Net and Realized Return
 ,Period,Net Return $,Net Return %,Realized $,Realized %,Open $,Our Capital,After Realized,Net % of Alloc,Realized % of Alloc
-Personal (paper),This month,"$10,291",11.56%,"$10,970",12.33%,-$679,"$88,990",,1.03%,1.10%
-Personal (paper),Since start,-$719,-0.72%,-$25,-0.02%,-$694,"$100,000","$99,975",-0.07%,-0.00%
+Personal (paper),This month,"$9,992",11.23%,"$11,419",12.83%,"-$1,427","$88,990",,1.00%,1.14%
+Personal (paper),Since start,"-$1,018",-1.02%,$424,0.42%,"-$1,442","$100,000","$100,424",-0.10%,0.04%
 
 
 Monthly Distributions (Crystallized)
 ,Month,NAV,HWM,Fee,Gain,Return %,Payout,Deposit,Distributed
 Personal (paper),2026-10,"$1,064,047","$1,066,897",55.0%,"-$2,850",-0.27%,$0,"$100,000",$0
 Personal (paper),2026-11,"$1,055,887","$1,066,897",55.0%,"-$11,010",-1.03%,$0,"$100,000",$0
+Personal (paper),2026-12,"$1,065,996","$1,066,897",55.0%,-$901,-0.08%,$0,"$100,000",$0
 
 
 Monthly Statements (full account value)
@@ -33,4 +34,4 @@ Personal (paper),$1.056M,-0.86%,-1.03%,$3.4k,$786,2,48,$23.6k,2%,2%,1%,1%,0%,2%,
 
 Fund Economics
 ,NAV,Net Profit,HWM,Fee Rate,Potential Payout,Deposit,To Ramp,Capital Account,Distributed,As Of (ET)
-Personal (paper),$1.066M,$-719,$1.067M,55.0%,$0,$100.0k,$100.0k,$99.3k,$0,2026-12-31 08:35
+Personal (paper),$1.066M,$-1.0k,$1.067M,55.0%,$0,$100.0k,$100.0k,$99.1k,$0,2026-12-31 17:30
