@@ -1,22 +1,22 @@
 ﻿Intraday Snapshot (full account value)
 ,AUM,MTD %,YTD %,Init Margin,VAR,# Pos,Δ$ %,β-Δ %,Init Margin %,Γ %,Vega %,1-day 99.5% VaR %,As Of (ET),Rlz MTD,UnRlz,Cadence
-Personal (paper),$1.066M / $1.067M,+0.96%,-0.06%,$28.7k,$9.4k,14,16%,15%,6%,17%,3%,21%,2026-12-31 04:10,+$9.3k,-$634,64%
+Personal (paper),$1.066M / $1.067M,+0.96%,-0.06%,$28.7k,$9.5k,14,16%,16%,6%,17%,3%,21%,2026-12-31 08:35,+$9.3k,-$694,64%
 
 
 Capital Account (NAV ledger)
 ,Month,Beginning,Additions,Redemptions,Net Income,Realized $,Realized %,Ending,Month %,YTD %,Our Estimate,Gap,Source
-Personal (paper),2026-12,"$88,990",$0,$0,"$10,351","$10,970",12.33%,"$99,341",11.63%,-0.66%,,,live estimate
+Personal (paper),2026-12,"$88,990",$0,$0,"$10,291","$10,970",12.33%,"$99,281",11.56%,-0.72%,,,live estimate
 Personal (paper),2026-11,"$97,150",$0,$0,"-$8,160","-$11,447",-11.78%,"$88,990",-8.40%,-11.01%,,,"estimate, month closed"
 Personal (paper),2026-10,"$100,000",$0,$0,"-$2,850",$453,0.45%,"$97,150",-2.85%,-2.85%,,,"estimate, month closed"
 
 ,Funding Notice,Room to Notice,Termination,Initial Amount,NLV As Of
-Personal (paper),"$50,000","$49,341","$10,000","$100,000",2026-12-31 02:03:28
+Personal (paper),"$50,000","$49,281","$10,000","$100,000",2026-12-31 06:33:28
 
 
 Net and Realized Return
 ,Period,Net Return $,Net Return %,Realized $,Realized %,Open $,Our Capital,After Realized,Net % of Alloc,Realized % of Alloc
-Personal (paper),This month,"$10,351",11.63%,"$10,970",12.33%,-$619,"$88,990",,1.04%,1.10%
-Personal (paper),Since start,-$659,-0.66%,-$25,-0.02%,-$634,"$100,000","$99,975",-0.07%,-0.00%
+Personal (paper),This month,"$10,291",11.56%,"$10,970",12.33%,-$679,"$88,990",,1.03%,1.10%
+Personal (paper),Since start,-$719,-0.72%,-$25,-0.02%,-$694,"$100,000","$99,975",-0.07%,-0.00%
 
 
 Monthly Distributions (Crystallized)
@@ -33,4 +33,4 @@ Personal (paper),$1.056M,-0.86%,-1.03%,$3.4k,$786,2,48,$23.6k,2%,2%,1%,1%,0%,2%,
 
 Fund Economics
 ,NAV,Net Profit,HWM,Fee Rate,Potential Payout,Deposit,To Ramp,Capital Account,Distributed,As Of (ET)
-Personal (paper),$1.066M,$-659,$1.067M,55.0%,$0,$100.0k,$100.0k,$99.3k,$0,2026-12-31 04:10
+Personal (paper),$1.066M,$-719,$1.067M,55.0%,$0,$100.0k,$100.0k,$99.3k,$0,2026-12-31 08:35
